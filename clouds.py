@@ -12,8 +12,6 @@ def get_cromwell_cloud_cover_open_meteo() -> int:
     
     # Open-Meteo uses direct geographical coordinates for Cromwell, NZ
     query_params = {
-        "latitude": -45.0466,
-        "longitude": 169.1860,
         "current": "cloud_cover",
         "timezone": "auto"  # Detects and maps the response timeline to NZ standard time
     }
